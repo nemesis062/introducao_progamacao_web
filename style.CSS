@@ -1,7 +1,12 @@
-table{
-    width:68%
-    border-collapse:collapse;
-    margin: 20px auto;
-    font-family: arial, sans-serif;
-    text-align: center
+body {
+    text-align: center;
+    background-image: url()
+    max-width: 500px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 32px;
+    text-decoration-line: underline;
+    text-decoration-color:white;
 }
